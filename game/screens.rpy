@@ -158,6 +158,8 @@ style say_dialogue:
     xpos gui.dialogue_xpos
     xsize gui.dialogue_width
     ypos gui.dialogue_ypos
+    line_leading 3 # adjust that number as required
+    line_spacing 3 # adjust that number as required
 
     adjust_spacing False
 
