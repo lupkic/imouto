@@ -9,6 +9,10 @@ define a = Character("Ambrus", kind=nvl, image="ambrus")
 define narrator = nvl_narrator
 define config.default_textshader = "dissolve:10"
 
+init:
+    $ config.font_replacement_map["LibreBaskerville-Regular.ttf", False, True] = ("LibreBaskerville-Italic.ttf", False, False)
+    $ style.nvl_vbox.box_spacing = 15
+
 # The game starts here.
 
 label start:
@@ -32,7 +36,7 @@ label start:
 
     He closed his eyes again. Another list that would become his future if he didn’t: arm falls off, start to stink, go hungry, get evicted. He could give up on a lot to get what he wanted, if it came to that. Trouble was, he didn’t want to stay in bed either.
 
-    He listened as the seconds ticked by. 
+    He listened as the seconds ticked by.
     
     Was there something wrong with his clock? It seemed to him what was sometimes an eternity could pass by in a moment. 
     

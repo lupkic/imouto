@@ -158,8 +158,8 @@ style say_dialogue:
     xpos gui.dialogue_xpos
     xsize gui.dialogue_width
     ypos gui.dialogue_ypos
-    line_leading 3 # adjust that number as required
-    line_spacing 3 # adjust that number as required
+    line_leading 3
+    line_spacing 3
 
     adjust_spacing False
 
@@ -1334,7 +1334,7 @@ style nvl_window:
     xfill True yfill True
     ypos 0
     background "gui/nvl.png"
-    padding (0, 0, 0, 15)
+    padding (20, 20, 0, 15)
 
 # The style for the text of the speaker's name
 style nvl_label:
@@ -1345,6 +1345,7 @@ style nvl_label:
     min_width 10
     textalign 1.0
 
+
 # The style for dialogue in NVL
 style nvl_dialogue:
     is say_dialogue
@@ -1352,12 +1353,15 @@ style nvl_dialogue:
     ypos 10
     xsize 800
     min_width 100
+    first_indent 20
 
 # The style for dialogue said by the narrator in NVL
 style nvl_thought:
     xpos 20
     xsize 800
     min_width 100
+
+
     # is nvl_dialogue
 
 style nvl_button: #nvl choice button position
