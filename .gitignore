@@ -24,3 +24,9 @@
 /dialogue.tab
 /dialogue.txt
 /strings.json
+
+*.png~
+
+*.kra
+
+*.kra~
