@@ -50,7 +50,7 @@ define gui.muted_color = '#e0a366'
 define gui.hover_muted_color = '#eac199'
 
 ## The colors used for dialogue and menu choice text.
-define gui.text_color = '#404040'
+define gui.text_color = '#FAFAF0'
 define gui.interface_text_color = '#404040'
 
 
@@ -66,7 +66,7 @@ define gui.name_text_font = "LibreBaskerville-Regular.ttf"
 define gui.interface_text_font = "LibreBaskerville-Regular.ttf"
 
 ## The size of normal dialogue text.
-define gui.text_size = 22
+define gui.text_size = 21
 
 ## The size of character names.
 define gui.name_text_size = 30

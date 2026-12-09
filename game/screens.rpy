@@ -10,6 +10,7 @@ init offset = -1
 ################################################################################
 
 style default:
+    outlines [ (2, "#44403A", 1, 1) ]
     properties gui.text_properties()
     language gui.language
 

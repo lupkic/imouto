@@ -11,7 +11,7 @@ define config.default_textshader = "dissolve:10"
 
 init:
     $ config.font_replacement_map["LibreBaskerville-Regular.ttf", False, True] = ("LibreBaskerville-Italic.ttf", False, False)
-    $ style.nvl_vbox.box_spacing = 15
+    $ style.nvl_vbox.box_spacing = 16
 
 # The game starts here.
 
@@ -21,14 +21,15 @@ label start:
     # add a file (named either "bg room.png" or "bg room.jpg") to the
     # images directory to show it.
 
-    scene bg room
-
+    scene bg test
     # This shows a character sprite. A placeholder is used, but you can
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
 
 
     # These display lines of dialogue.
+    show doll smal at right
+
     """
     He woke to the familiar outlines of his room. His right arm beneath him had gone dead from the pressure.
 
